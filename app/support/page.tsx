@@ -11,10 +11,13 @@ import Link from 'next/link'
 export const metadata = {
   title: 'Your Wallet - Destek',
   description: 'Your Wallet destek merkezi - Sorularınızı yanıtlayalım ve size yardımcı olalım.',
+  alternates: {
+    canonical: 'https://yourwallet.io/support',
+  },
   openGraph: {
     title: 'Your Wallet - Destek',
     description: 'Your Wallet destek merkezi - Sorularınızı yanıtlayalım ve size yardımcı olalım.',
-    url: 'https://yourwallet.tr/support',
+    url: 'https://yourwallet.io/support',
   },
 }
 

@@ -10,10 +10,10 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title: t('title'),
       description: t('description'),
-      url: 'https://yourwallet.tr/token-economics',
+      url: 'https://yourwallet.io/token-economics',
       images: [
         {
-          url: 'https://yourwallet.tr/og-preview.png',
+          url: 'https://yourwallet.io/og-preview.png',
           width: 1200,
           height: 630,
           alt: t('title'),
@@ -22,10 +22,13 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: 'summary_large_image',
-      site: 'https://yourwallet.tr',
+      site: 'https://yourwallet.io',
       title: t('title'),
       description: t('description'),
-      images: ['https://yourwallet.tr/og-preview.png'],
+      images: ['https://yourwallet.io/og-preview.png'],
+    },
+    alternates: {
+      canonical: 'https://yourwallet.io/token-economics',
     },
   }
 }

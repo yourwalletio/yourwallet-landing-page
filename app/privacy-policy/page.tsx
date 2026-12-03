@@ -4,10 +4,13 @@ import { useTranslations } from 'next-intl'
 export const metadata = {
   title: 'Your Wallet - Gizlilik Politikası',
   description: 'Your Wallet gizlilik politikası - Verilerinizin nasıl korunduğunu ve kullanıldığını öğrenin.',
+  alternates: {
+    canonical: 'https://yourwallet.io/privacy-policy',
+  },
   openGraph: {
     title: 'Your Wallet - Gizlilik Politikası',
     description: 'Your Wallet gizlilik politikası - Verilerinizin nasıl korunduğunu ve kullanıldığını öğrenin.',
-    url: 'https://yourwallet.tr/privacy-policy',
+    url: 'https://yourwallet.io/privacy-policy',
   },
 }
 

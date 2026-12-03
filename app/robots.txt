@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: 
 Disallow: /cgi-bin/
-Sitemap: https://yourwallet.tr/sitemap.xml
+Sitemap: https://yourwallet.io/sitemap.xml

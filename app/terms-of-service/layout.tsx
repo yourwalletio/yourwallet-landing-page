@@ -10,14 +10,17 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title: t('title'),
       description: t('description'),
-      url: 'https://yourwallet.tr/terms-of-service',
+      url: 'https://yourwallet.io/terms-of-service',
       images: [
         {
-          url: 'https://yourwallet.tr/preview.png',
+          url: 'https://yourwallet.io/preview.png',
           width: 1200,
           height: 630,
         },
       ],
+    },
+    alternates: {
+      canonical: 'https://yourwallet.io/terms-of-service',
     },
   }
 }

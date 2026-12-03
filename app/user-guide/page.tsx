@@ -7,6 +7,9 @@ import { useTranslations } from "next-intl";
 export const metadata: Metadata = {
   title: "Kullanım Kılavuzu | Your Wallet",
   description: "Your Wallet mobil uygulamasının kullanım kılavuzu ve detaylı kullanım talimatları.",
+  alternates: {
+    canonical: "https://yourwallet.io/user-guide",
+  },
 };
 
 const UserGuidePage = () => {

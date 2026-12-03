@@ -36,12 +36,12 @@ export async function generateMetadata(): Promise<Metadata> {
     description: messages.metadata.description,
     openGraph: {
       type: "website",
-      url: "https://yourwallet.tr",
+      url: "https://yourwallet.io",
       title: messages.metadata.title,
       description: messages.metadata.og.description,
       images: [
         {
-          url: "https://yourwallet.tr/og-preview.png",
+          url: "https://yourwallet.io/og-preview.png",
           width: 1200,
           height: 630,
           alt: messages.metadata.og.alt,
@@ -50,11 +50,11 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: "summary_large_image",
-      site: "https://yourwallet.tr",
+      site: "https://yourwallet.io",
       title: messages.metadata.title,
       description: messages.metadata.twitter.description,
       images: [
-        "https://yourwallet.tr/og-preview.png",
+        "https://yourwallet.io/og-preview.png",
       ],
     },
   };

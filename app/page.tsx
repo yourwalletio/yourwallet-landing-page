@@ -148,13 +148,16 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Your Wallet",
     description: t('description'),
+    alternates: {
+      canonical: 'https://yourwallet.io',
+    },
     openGraph: {
       title: t('title'),
       description: t('og.description'),
-      url: 'https://yourwallet.tr',
+      url: 'https://yourwallet.io',
       images: [
         {
-          url: 'https://yourwallet.tr/og-preview.png',
+          url: 'https://yourwallet.io/og-preview.png',
           width: 1200,
           height: 630,
           alt: t('og.alt'),
@@ -163,10 +166,10 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     twitter: {
       card: 'summary_large_image',
-      site: 'https://yourwallet.tr',
+      site: 'https://yourwallet.io',
       title: t('title'),
       description: t('twitter.description'),
-      images: ['https://yourwallet.tr/og-preview.png'],
+      images: ['https://yourwallet.io/og-preview.png'],
     },
   }
 }
